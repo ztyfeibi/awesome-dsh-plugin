@@ -1,0 +1,6 @@
+url: https://github.com/ztyfeibi/dsh-go-quota-minimal
+name: ztyfeibi/dsh-go-quota-minimal
+category: usage
+description:
+  en: "Extremely minimal OpenCode GO quota display: one 36px three-segment sidebar ring for the 5-hour, weekly and monthly limits, plus a click-to-open popover with percentages and reset countdowns. Same-origin proxy; no chat command, settings page, or cost statistics."
+  zh: "极简的 OpenCode GO 额度显示：侧栏只有一个 36px 三段环，分别表示 5 小时、周、月额度；点开弹层查看百分比与重置倒计时。同源代理；没有聊天命令、设置页或成本统计。"
